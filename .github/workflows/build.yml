@@ -32,7 +32,7 @@ jobs:
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
         with:
-          source-directory: ./fire-in-the-hole-v1.2.0
+          path: ./fire-in-the-hole-v1.2.0
           bindings: geode-sdk/bindings
           bindings-ref: main
           combine: true
