@@ -9,8 +9,13 @@
 	"id": "firedev.fire-in-the-hole",
 	"name": "Fire in the Hole",
 	"version": "v1.2.0",
-	"developer": "FireDev",
+	"developer": "Jpzindopagodin",
 	"description": "Adds a 70x70 \"Fire in the hole!\" image above the daily chest with a click counter, plus Shop and Rebirth buttons in the bottom bar.",
+	"resources": {
+		"sprites": [
+			"recourses/*.png"
+		]
+	},
 	"settings": {
 		"play-sound": {
 			"type": "bool",
