@@ -811,7 +811,8 @@ class $modify(FireMenuLayer, MenuLayer) {
 
 		if (chest && chest->getParent()) {
 			auto local = posInLayer(this, chest);
-			pos = { local.x, local.y + chest->getContentSize().height * 0.5f + FIRE_SIZE * 0.5f + 10.f };
+	pos = CCPoint(local.x, local.y + chest->getContentSize().height * 0.5f + FIRE_SIZE * 0.5f + 10.f);
+
 		}
 
 		pos.x = std::clamp(pos.x, FIRE_SIZE * 0.5f + 5.f, winSize.width - FIRE_SIZE * 0.5f - 5.f);
