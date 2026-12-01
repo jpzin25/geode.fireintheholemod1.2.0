@@ -11,10 +11,14 @@
 	"version": "v1.2.0",
 	"developer": "Jpzindopagodin",
 	"description": "Adds a 70x70 \"Fire in the hole!\" image above the daily chest with a click counter, plus Shop and Rebirth buttons in the bottom bar.",
-	"resources": {
+		"resources": {
 		"files": [
-			"recourses/*.png"
+			"recourses/fire-in-the-hole.png",
+			"recourses/shop-icon.png",
+			"recourses/rebirth-icon.png"
 		]
+	},
+
 	},
 	"settings": {
 		"play-sound": {
