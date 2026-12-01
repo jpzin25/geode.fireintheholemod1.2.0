@@ -12,7 +12,7 @@
 	"developer": "Jpzindopagodin",
 	"description": "Adds a 70x70 \"Fire in the hole!\" image above the daily chest with a click counter, plus Shop and Rebirth buttons in the bottom bar.",
 	"resources": {
-		"sprites": [
+		"files": [
 			"recourses/*.png"
 		]
 	},
